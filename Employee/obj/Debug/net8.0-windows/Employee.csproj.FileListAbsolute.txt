@@ -1,0 +1,16 @@
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.Form1.resources
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.csproj.GenerateResource.cache
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.AssemblyInfoInputs.cache
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.AssemblyInfo.cs
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.csproj.CoreCompileInputs.cache
+C:\Users\tyler\source\repos\Employee\Employee\bin\Debug\net8.0-windows\Employee.exe
+C:\Users\tyler\source\repos\Employee\Employee\bin\Debug\net8.0-windows\Employee.deps.json
+C:\Users\tyler\source\repos\Employee\Employee\bin\Debug\net8.0-windows\Employee.runtimeconfig.json
+C:\Users\tyler\source\repos\Employee\Employee\bin\Debug\net8.0-windows\Employee.dll
+C:\Users\tyler\source\repos\Employee\Employee\bin\Debug\net8.0-windows\Employee.pdb
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.dll
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\refint\Employee.dll
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.pdb
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\Employee.genruntimeconfig.cache
+C:\Users\tyler\source\repos\Employee\Employee\obj\Debug\net8.0-windows\ref\Employee.dll
